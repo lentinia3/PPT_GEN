@@ -1,0 +1,680 @@
+{
+  "id": "executive-summary-strategic",
+  "name": "Executive Business Review",
+  "description": "High-impact executive summary following pyramid principle with strategic insights and recommendations",
+  "category": "executive",
+  "version": "1.0.0",
+  "thumbnail": "/templates/thumbnails/executive-summary.png",
+  "metadata": {
+    "author": "Executive Communication Framework",
+    "created": "2025-01-07",
+    "tags": ["executive", "board", "strategy", "summary", "decision"],
+    "estimatedDuration": "8-10 minutes",
+    "targetAudience": "Board of Directors, C-Suite, Senior Leadership"
+  },
+  "narrativeStructure": {
+    "framework": "Executive Pyramid",
+    "principle": "Answer First",
+    "structure": "Conclusion → Supporting Arguments → Evidence → Implications",
+    "keyElements": [
+      "Bottom line up front (BLUF)",
+      "Three key messages maximum",
+      "Clear decision points",
+      "Risk-adjusted recommendations"
+    ]
+  },
+  "globalStyles": {
+    "colorScheme": {
+      "primary": "#1e40af",
+      "secondary": "#64748b",
+      "accent": "#059669",
+      "alert": "#dc2626",
+      "background": "#ffffff",
+      "text": "#1e293b",
+      "muted": "#94a3b8"
+    },
+    "typography": {
+      "fontFamily": "Georgia, 'Times New Roman', serif",
+      "titleSize": 40,
+      "subtitleSize": 28,
+      "bodySize": 16,
+      "captionSize": 12
+    },
+    "spacing": {
+      "slideMargin": 50,
+      "elementGap": 25,
+      "lineHeight": 1.5
+    }
+  },
+  "slides": [
+    {
+      "id": "title-slide",
+      "order": 1,
+      "type": "executive-title",
+      "purpose": "Establish gravitas and preview strategic focus",
+      "layout": "executive-formal",
+      "title": "Executive Business Review",
+      "subtitle": "Strategic Performance & Growth Initiatives",
+      "narrativeNote": "Set executive tone with immediate value signal",
+      "elements": [
+        {
+          "id": "company-identity",
+          "type": "logo-lockup",
+          "position": { "x": 10, "y": 10, "width": 30, "height": 10 },
+          "content": {
+            "logo": "company.logo",
+            "tagline": "Confidential & Proprietary"
+          }
+        },
+        {
+          "id": "performance-signal",
+          "type": "indicator",
+          "position": { "x": 70, "y": 10, "width": 20, "height": 10 },
+          "content": {
+            "metric": "YTD Performance",
+            "value": "+22%",
+            "status": "on-track"
+          },
+          "dataMapping": "performance.ytd"
+        },
+        {
+          "id": "main-title",
+          "type": "text",
+          "position": { "x": 10, "y": 38, "width": 80, "height": 15 },
+          "style": { 
+            "fontSize": 48, 
+            "fontWeight": "normal", 
+            "textAlign": "center",
+            "letterSpacing": "0.5px"
+          }
+        },
+        {
+          "id": "subtitle",
+          "type": "text",
+          "position": { "x": 10, "y": 54, "width": 80, "height": 8 },
+          "style": { 
+            "fontSize": 24, 
+            "textAlign": "center", 
+            "color": "#64748b",
+            "fontStyle": "italic"
+          }
+        },
+        {
+          "id": "meeting-context",
+          "type": "text",
+          "position": { "x": 10, "y": 85, "width": 80, "height": 5 },
+          "content": {
+            "template": "Board Meeting | {date} | {quarter} Review"
+          },
+          "dataMapping": "metadata.meetingContext",
+          "style": { 
+            "fontSize": 14, 
+            "textAlign": "center", 
+            "color": "#94a3b8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "executive-headlines",
+      "order": 2,
+      "type": "key-messages",
+      "purpose": "Pyramid principle - lead with answers and recommendations",
+      "layout": "three-pillar",
+      "title": "Executive Summary",
+      "narrativeNote": "Three crisp messages that tell the complete story",
+      "elements": [
+        {
+          "id": "strategic-headline",
+          "type": "headline-box",
+          "position": { "x": 10, "y": 20, "width": 80, "height": 12 },
+          "content": {
+            "text": "Strong execution delivers 22% growth YTD, positioning for accelerated expansion",
+            "style": {
+              "fontSize": 22,
+              "fontWeight": "bold",
+              "color": "#1e40af",
+              "textAlign": "center",
+              "backgroundColor": "#eff6ff",
+              "padding": 20,
+              "borderTop": "3px solid #1e40af"
+            }
+          }
+        },
+        {
+          "id": "three-messages",
+          "type": "message-pillars",
+          "position": { "x": 10, "y": 35, "width": 80, "height": 35 },
+          "pillars": [
+            {
+              "number": "1",
+              "title": "Performance Ahead of Plan",
+              "message": "Revenue +22% YTD, EBITDA margin expanded 320bps",
+              "evidence": [
+                "All regions exceeding targets",
+                "New product adoption 2.1x plan",
+                "Customer retention at 95%"
+              ],
+              "implication": "Raise FY guidance to $520M",
+              "color": "#059669"
+            },
+            {
+              "number": "2",
+              "title": "Market Share Gains Accelerating",
+              "message": "Captured 3.2 points of share in core markets",
+              "evidence": [
+                "Won 7 of 10 strategic accounts",
+                "Competitor struggling with quality",
+                "Brand perception up 18 points"
+              ],
+              "implication": "Window to consolidate position",
+              "color": "#1e40af"
+            },
+            {
+              "number": "3",
+              "title": "Investment in Growth Required",
+              "message": "$45M investment unlocks $200M opportunity",
+              "evidence": [
+                "APAC market entry validated",
+                "AI capability gap vs. competitors",
+                "Talent constraints in key roles"
+              ],
+              "implication": "Board approval needed this quarter",
+              "color": "#dc2626"
+            }
+          ]
+        },
+        {
+          "id": "decision-required",
+          "type": "decision-callout",
+          "position": { "x": 10, "y": 73, "width": 80, "height": 12 },
+          "content": {
+            "label": "Decision Required",
+            "text": "Approve $45M growth investment package to capture market opportunity",
+            "urgency": "Competitive window closing Q2 2025",
+            "style": {
+              "backgroundColor": "#fef2f2",
+              "borderLeft": "4px solid #dc2626",
+              "padding": 15
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "performance-snapshot",
+      "order": 3,
+      "type": "dashboard",
+      "purpose": "Comprehensive performance view in executive-friendly format",
+      "layout": "balanced-scorecard",
+      "title": "Business Performance Scorecard",
+      "narrativeNote": "One-page view of business health",
+      "elements": [
+        {
+          "id": "financial-metrics",
+          "type": "scorecard-section",
+          "position": { "x": 10, "y": 20, "width": 42, "height": 30 },
+          "section": {
+            "title": "Financial Performance",
+            "metrics": [
+              {
+                "label": "Revenue YTD",
+                "value": "$387M",
+                "target": "$365M",
+                "variance": "+6.0%",
+                "trend": "up",
+                "sparkline": true
+              },
+              {
+                "label": "EBITDA Margin",
+                "value": "24.3%",
+                "target": "21.0%",
+                "variance": "+3.3pp",
+                "trend": "up",
+                "sparkline": true
+              },
+              {
+                "label": "Free Cash Flow",
+                "value": "$67M",
+                "target": "$55M",
+                "variance": "+21.8%",
+                "trend": "up",
+                "sparkline": true
+              },
+              {
+                "label": "ROIC",
+                "value": "18.7%",
+                "target": "15.0%",
+                "variance": "+3.7pp",
+                "trend": "stable",
+                "sparkline": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "operational-metrics",
+          "type": "scorecard-section",
+          "position": { "x": 55, "y": 20, "width": 40, "height": 30 },
+          "section": {
+            "title": "Operational Excellence",
+            "metrics": [
+              {
+                "label": "Customer Retention",
+                "value": "95%",
+                "target": "92%",
+                "variance": "+3pp",
+                "trend": "up"
+              },
+              {
+                "label": "NPS Score",
+                "value": "67",
+                "target": "60",
+                "variance": "+7",
+                "trend": "up"
+              },
+              {
+                "label": "Market Share",
+                "value": "23.4%",
+                "target": "22.0%",
+                "variance": "+1.4pp",
+                "trend": "up"
+              },
+              {
+                "label": "Employee Engagement",
+                "value": "82%",
+                "target": "80%",
+                "variance": "+2pp",
+                "trend": "stable"
+              }
+            ]
+          }
+        },
+        {
+          "id": "strategic-progress",
+          "type": "initiative-tracker",
+          "position": { "x": 10, "y": 53, "width": 85, "height": 35 },
+          "tracker": {
+            "title": "Strategic Initiative Progress",
+            "initiatives": [
+              {
+                "name": "Digital Transformation",
+                "progress": 75,
+                "status": "on-track",
+                "milestone": "Platform launch Q1",
+                "investment": "$12M",
+                "roi": "2.3x"
+              },
+              {
+                "name": "Geographic Expansion",
+                "progress": 45,
+                "status": "accelerate",
+                "milestone": "APAC entry Q2",
+                "investment": "$18M",
+                "roi": "3.1x projected"
+              },
+              {
+                "name": "Product Innovation",
+                "progress": 60,
+                "status": "on-track",
+                "milestone": "AI features Q2",
+                "investment": "$8M",
+                "roi": "2.8x projected"
+              },
+              {
+                "name": "M&A Integration",
+                "progress": 90,
+                "status": "ahead",
+                "milestone": "Synergies realized",
+                "investment": "$5M",
+                "roi": "4.2x"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "strategic-analysis",
+      "order": 4,
+      "type": "strategic-framework",
+      "purpose": "Strategic context using classic consulting frameworks",
+      "layout": "framework-based",
+      "title": "Strategic Position: Poised for Breakout Growth",
+      "narrativeNote": "Where to play and how to win analysis",
+      "elements": [
+        {
+          "id": "growth-share-matrix",
+          "type": "bcg-matrix",
+          "position": { "x": 10, "y": 20, "width": 45, "height": 38 },
+          "matrixConfig": {
+            "title": "Portfolio Analysis",
+            "products": [
+              { "name": "Core Platform", "share": 35, "growth": 15, "revenue": "$180M", "quadrant": "star" },
+              { "name": "Legacy Suite", "share": 45, "growth": 3, "revenue": "$120M", "quadrant": "cash-cow" },
+              { "name": "AI Solutions", "share": 8, "growth": 45, "revenue": "$35M", "quadrant": "question" },
+              { "name": "Services", "share": 25, "growth": 8, "revenue": "$52M", "quadrant": "cash-cow" }
+            ],
+            "recommendations": {
+              "star": "Invest aggressively",
+              "cash-cow": "Optimize margins",
+              "question": "Selective investment",
+              "dog": "Divest or discontinue"
+            }
+          }
+        },
+        {
+          "id": "competitive-forces",
+          "type": "porters-five",
+          "position": { "x": 58, "y": 20, "width": 37, "height": 38 },
+          "forcesConfig": {
+            "title": "Industry Attractiveness",
+            "forces": {
+              "rivalry": { "level": "medium", "trend": "increasing", "factor": "Consolidation wave" },
+              "new_entrants": { "level": "low", "trend": "stable", "factor": "High barriers" },
+              "substitutes": { "level": "medium", "trend": "increasing", "factor": "AI disruption" },
+              "buyers": { "level": "high", "trend": "stable", "factor": "Price pressure" },
+              "suppliers": { "level": "low", "trend": "decreasing", "factor": "Multiple options" }
+            },
+            "overall": "Attractive with selective pressures"
+          }
+        },
+        {
+          "id": "value-creation",
+          "type": "waterfall",
+          "position": { "x": 10, "y": 61, "width": 85, "height": 28 },
+          "waterfallConfig": {
+            "title": "Value Creation Bridge to 2027",
+            "startValue": "$520M",
+            "endValue": "$850M",
+            "components": [
+              { "name": "Organic Growth", "value": 120, "category": "growth" },
+              { "name": "Market Share Gains", "value": 85, "category": "growth" },
+              { "name": "Geographic Expansion", "value": 75, "category": "growth" },
+              { "name": "M&A Synergies", "value": 45, "category": "growth" },
+              { "name": "Operational Excellence", "value": 35, "category": "efficiency" },
+              { "name": "Market Headwinds", "value": -30, "category": "risk" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "investment-case",
+      "order": 5,
+      "type": "investment-proposal",
+      "purpose": "Make the case for growth investment with clear ROI",
+      "layout": "business-case",
+      "title": "Growth Investment Proposal: $45M to Capture $200M Opportunity",
+      "narrativeNote": "Investment thesis with risk-adjusted returns",
+      "elements": [
+        {
+          "id": "investment-summary",
+          "type": "investment-overview",
+          "position": { "x": 10, "y": 20, "width": 85, "height": 15 },
+          "overview": {
+            "totalInvestment": "$45M",
+            "timeframe": "18 months",
+            "expectedReturn": "$200M incremental revenue",
+            "roi": "4.4x",
+            "payback": "14 months",
+            "irr": "47%"
+          }
+        },
+        {
+          "id": "investment-allocation",
+          "type": "allocation-chart",
+          "position": { "x": 10, "y": 38, "width": 42, "height": 30 },
+          "allocationConfig": {
+            "title": "Investment Allocation",
+            "categories": [
+              { "name": "APAC Expansion", "amount": "$18M", "percentage": 40 },
+              { "name": "AI/ML Capabilities", "amount": "$12M", "percentage": 27 },
+              { "name": "Talent Acquisition", "amount": "$8M", "percentage": 18 },
+              { "name": "Marketing & Brand", "amount": "$5M", "percentage": 11 },
+              { "name": "Infrastructure", "amount": "$2M", "percentage": 4 }
+            ]
+          }
+        },
+        {
+          "id": "return-scenarios",
+          "type": "scenario-analysis",
+          "position": { "x": 55, "y": 38, "width": 40, "height": 30 },
+          "scenarioConfig": {
+            "title": "Return Scenarios",
+            "scenarios": [
+              {
+                "case": "Conservative",
+                "probability": "30%",
+                "revenue": "$140M",
+                "roi": "3.1x",
+                "assumptions": ["Slower adoption", "Competition intensifies"]
+              },
+              {
+                "case": "Base",
+                "probability": "50%",
+                "revenue": "$200M",
+                "roi": "4.4x",
+                "assumptions": ["Normal execution", "Market growth continues"]
+              },
+              {
+                "case": "Optimistic",
+                "probability": "20%",
+                "revenue": "$280M",
+                "roi": "6.2x",
+                "assumptions": ["Accelerated adoption", "Competitor struggles"]
+              }
+            ],
+            "weightedAverage": "$196M"
+          }
+        },
+        {
+          "id": "risk-mitigation",
+          "type": "risk-matrix",
+          "position": { "x": 10, "y": 71, "width": 85, "height": 20 },
+          "riskConfig": {
+            "title": "Risk Assessment & Mitigation",
+            "risks": [
+              {
+                "risk": "Execution complexity",
+                "probability": "Medium",
+                "impact": "High",
+                "mitigation": "Phased rollout with milestones",
+                "owner": "COO"
+              },
+              {
+                "risk": "Talent availability",
+                "probability": "High",
+                "impact": "Medium",
+                "mitigation": "Partner with exec search, retention bonuses",
+                "owner": "CHRO"
+              },
+              {
+                "risk": "Technology integration",
+                "probability": "Low",
+                "impact": "Medium",
+                "mitigation": "Proven platform, external expertise",
+                "owner": "CTO"
+              },
+              {
+                "risk": "Market dynamics",
+                "probability": "Medium",
+                "impact": "Medium",
+                "mitigation": "Flexible strategy, scenario planning",
+                "owner": "CSO"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "recommendation-summary",
+      "order": 6,
+      "type": "final-recommendations",
+      "purpose": "Clear call to action with specific next steps",
+      "layout": "decision-driven",
+      "title": "Recommendations & Next Steps",
+      "narrativeNote": "Drive to decision with clear actions and timeline",
+      "elements": [
+        {
+          "id": "board-recommendations",
+          "type": "recommendation-list",
+          "position": { "x": 10, "y": 20, "width": 85, "height": 35 },
+          "recommendations": [
+            {
+              "priority": "1",
+              "recommendation": "Approve $45M growth investment package",
+              "rationale": "Capture time-sensitive market opportunity before competitive window closes",
+              "timeline": "Today",
+              "owner": "Board"
+            },
+            {
+              "priority": "2",
+              "recommendation": "Raise FY guidance to $520M",
+              "rationale": "Strong YTD performance and visibility support higher targets",
+              "timeline": "Earnings call",
+              "owner": "CEO/CFO"
+            },
+            {
+              "priority": "3",
+              "recommendation": "Accelerate APAC market entry",
+              "rationale": "First-mover advantage in $2B addressable market",
+              "timeline": "Q1 2025",
+              "owner": "CEO"
+            },
+            {
+              "priority": "4",
+              "recommendation": "Establish AI Center of Excellence",
+              "rationale": "Critical capability gap vs. next-gen competitors",
+              "timeline": "Q2 2025",
+              "owner": "CTO"
+            }
+          ]
+        },
+        {
+          "id": "implementation-timeline",
+          "type": "milestone-chart",
+          "position": { "x": 10, "y": 58, "width": 85, "height": 20 },
+          "milestoneConfig": {
+            "title": "Implementation Milestones",
+            "milestones": [
+              { "date": "Today", "event": "Board approval", "deliverable": "Investment authorization" },
+              { "date": "Jan 15", "event": "Team mobilization", "deliverable": "Leadership appointments" },
+              { "date": "Feb 1", "event": "APAC launch", "deliverable": "Singapore office operational" },
+              { "date": "Mar 15", "event": "AI platform beta", "deliverable": "First customer pilots" },
+              { "date": "Jun 30", "event": "Progress review", "deliverable": "Board update & adjustment" }
+            ]
+          }
+        },
+        {
+          "id": "closing-message",
+          "type": "executive-close",
+          "position": { "x": 10, "y": 82, "width": 85, "height": 10 },
+          "content": {
+            "message": "We have momentum, market position, and clear opportunity. With your support, we will accelerate our transformation from market leader to category definer.",
+            "style": {
+              "fontSize": 18,
+              "fontStyle": "italic",
+              "textAlign": "center",
+              "color": "#1e40af"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "dataMapping": {
+    "sources": [
+      {
+        "id": "financial_systems",
+        "type": "erp",
+        "fields": ["revenue", "costs", "margins", "cash_flow", "balance_sheet"]
+      },
+      {
+        "id": "operational_metrics",
+        "type": "bi_platform",
+        "fields": ["kpis", "productivity", "quality", "efficiency"]
+      },
+      {
+        "id": "market_intelligence",
+        "type": "external",
+        "fields": ["market_size", "share", "competitors", "trends"]
+      },
+      {
+        "id": "strategic_planning",
+        "type": "internal",
+        "fields": ["initiatives", "investments", "projections", "scenarios"]
+      }
+    ],
+    "aggregations": [
+      {
+        "name": "executive_dashboard",
+        "level": "company",
+        "frequency": "monthly",
+        "lag": "5 days"
+      }
+    ]
+  },
+  "presentationFlow": {
+    "sections": [
+      {
+        "name": "Opening",
+        "slides": ["title-slide", "executive-headlines"],
+        "duration": "2 minutes",
+        "objective": "Answer first - establish key messages"
+      },
+      {
+        "name": "Performance",
+        "slides": ["performance-snapshot"],
+        "duration": "2 minutes",
+        "objective": "Validate execution excellence"
+      },
+      {
+        "name": "Strategy",
+        "slides": ["strategic-analysis"],
+        "duration": "2 minutes",
+        "objective": "Demonstrate strategic thinking"
+      },
+      {
+        "name": "Investment",
+        "slides": ["investment-case"],
+        "duration": "3 minutes",
+        "objective": "Make the business case"
+      },
+      {
+        "name": "Decision",
+        "slides": ["recommendation-summary"],
+        "duration": "1 minute",
+        "objective": "Drive to decision"
+      }
+    ],
+    "executiveTips": [
+      "Start with the recommendation",
+      "Use the 10-20-30 rule: 10 slides, 20 minutes, 30pt font minimum",
+      "One message per slide",
+      "Lead with data, follow with story",
+      "Always include next steps"
+    ]
+  },
+  "qualityStandards": {
+    "executiveReadiness": {
+      "checkpoints": [
+        "Passes elevator test",
+        "Clear ask with rationale",
+        "Risk acknowledgment",
+        "Implementation plan",
+        "Success metrics defined"
+      ]
+    },
+    "boardStandards": {
+      "requirements": [
+        "Fact-based analysis",
+        "Competitive context",
+        "Financial rigor",
+        "Risk assessment",
+        "Clear governance"
+      ]
+    }
+  }
+}

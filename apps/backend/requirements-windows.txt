@@ -1,0 +1,41 @@
+# Core Dependencies for Windows - Simplified Version
+# Use pre-built wheels to avoid compilation issues
+
+# FastAPI and Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# PowerPoint Generation
+python-pptx==0.6.23
+openpyxl==3.1.2
+
+# Google Gemini AI
+google-generativeai==0.3.2
+
+# Data Processing (using compatible versions)
+pandas==1.5.3
+numpy==1.24.3
+matplotlib==3.7.1
+seaborn==0.12.2
+
+# File Processing
+pillow==10.1.0
+
+# HTTP Client
+httpx==0.25.2
+aiofiles==23.2.1
+
+# Utilities
+python-dotenv==1.0.0
+python-multipart==0.0.6
+
+# Simple Database (SQLite for development)
+sqlalchemy==2.0.23
+
+# Template Engine
+jinja2==3.1.2
+
+# CORS
+fastapi-cors==0.0.6

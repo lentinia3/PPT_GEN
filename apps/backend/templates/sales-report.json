@@ -1,0 +1,686 @@
+{
+  "id": "sales-report-strategic",
+  "name": "Strategic Sales Performance Report",
+  "description": "Comprehensive quarterly sales analysis following pyramid principle with situation-complication-resolution narrative arc",
+  "category": "sales",
+  "version": "1.0.0",
+  "thumbnail": "/templates/thumbnails/sales-report.png",
+  "metadata": {
+    "author": "Strategic Consulting Framework",
+    "created": "2025-01-07",
+    "tags": ["sales", "quarterly", "performance", "executive", "pyramid-principle"],
+    "estimatedDuration": "15-20 minutes",
+    "targetAudience": "C-Suite, Board of Directors, Sales Leadership"
+  },
+  "narrativeStructure": {
+    "framework": "SCR",
+    "situation": "Current market position and quarterly performance context",
+    "complication": "Performance gaps, competitive pressures, and growth challenges",
+    "resolution": "Strategic recommendations and action plan",
+    "keyQuestions": [
+      "How did we perform against targets?",
+      "What drove performance variance?",
+      "Where are our growth opportunities?",
+      "What actions will maximize next quarter's performance?"
+    ]
+  },
+  "globalStyles": {
+    "colorScheme": {
+      "primary": "#003d7a",
+      "secondary": "#0066cc",
+      "accent": "#00a859",
+      "warning": "#ff6b35",
+      "background": "#ffffff",
+      "text": "#2c3e50",
+      "muted": "#6c757d"
+    },
+    "typography": {
+      "fontFamily": "Calibri, Arial, sans-serif",
+      "titleSize": 36,
+      "subtitleSize": 24,
+      "bodySize": 14,
+      "captionSize": 11
+    },
+    "spacing": {
+      "slideMargin": 40,
+      "elementGap": 20,
+      "lineHeight": 1.5
+    }
+  },
+  "slides": [
+    {
+      "id": "title-slide",
+      "order": 1,
+      "type": "title",
+      "purpose": "Executive hook - establish credibility and preview key message",
+      "layout": "center-aligned",
+      "title": "Q4 2024 Sales Performance",
+      "subtitle": "Strategic Analysis & Growth Recommendations",
+      "narrativeNote": "Start with the answer: Performance status and recommended actions",
+      "elements": [
+        {
+          "id": "company-logo",
+          "type": "image",
+          "position": { "x": 10, "y": 10, "width": 20, "height": 10 },
+          "dataMapping": "company.logo"
+        },
+        {
+          "id": "performance-indicator",
+          "type": "kpi",
+          "position": { "x": 70, "y": 10, "width": 20, "height": 10 },
+          "dataMapping": "summary.quarterlyGrowth",
+          "format": "percentage",
+          "conditionalFormatting": {
+            "positive": "#00a859",
+            "negative": "#ff6b35"
+          }
+        },
+        {
+          "id": "main-title",
+          "type": "text",
+          "position": { "x": 10, "y": 40, "width": 80, "height": 15 },
+          "style": { "fontSize": 44, "fontWeight": "bold", "textAlign": "center" }
+        },
+        {
+          "id": "subtitle",
+          "type": "text",
+          "position": { "x": 10, "y": 58, "width": 80, "height": 10 },
+          "style": { "fontSize": 28, "textAlign": "center", "color": "#6c757d" }
+        },
+        {
+          "id": "date-stamp",
+          "type": "text",
+          "position": { "x": 10, "y": 85, "width": 80, "height": 5 },
+          "dataMapping": "metadata.presentationDate",
+          "style": { "fontSize": 12, "textAlign": "center", "color": "#6c757d" }
+        }
+      ]
+    },
+    {
+      "id": "executive-summary",
+      "order": 2,
+      "type": "summary",
+      "purpose": "Pyramid principle - lead with conclusions and key insights",
+      "layout": "structured-hierarchy",
+      "title": "Executive Summary: Accelerating Growth Through Strategic Focus",
+      "narrativeNote": "Answer first: What happened, why it matters, what to do",
+      "elements": [
+        {
+          "id": "key-message",
+          "type": "callout-box",
+          "position": { "x": 10, "y": 20, "width": 80, "height": 12 },
+          "content": {
+            "template": "Q4 delivered {quarterlyGrowth}% growth, {performanceVsTarget} target, positioning us for {nextQuarterProjection}% growth in Q1 2025",
+            "style": { "backgroundColor": "#f0f8ff", "borderLeft": "4px solid #0066cc", "padding": 15 }
+          },
+          "dataMapping": ["summary.quarterlyGrowth", "summary.performanceVsTarget", "projections.q1Growth"]
+        },
+        {
+          "id": "three-pillar-insights",
+          "type": "three-column-insights",
+          "position": { "x": 10, "y": 35, "width": 80, "height": 30 },
+          "columns": [
+            {
+              "title": "Performance Drivers",
+              "icon": "trending-up",
+              "points": [
+                "Enterprise segment +32% YoY",
+                "New product adoption 2.3x target",
+                "Customer retention at 94%"
+              ],
+              "color": "#00a859"
+            },
+            {
+              "title": "Challenge Areas",
+              "icon": "alert-triangle",
+              "points": [
+                "SMB segment -8% vs plan",
+                "APAC market penetration slow",
+                "Sales cycle lengthening 15%"
+              ],
+              "color": "#ff6b35"
+            },
+            {
+              "title": "Strategic Imperatives",
+              "icon": "target",
+              "points": [
+                "Double down on Enterprise",
+                "Accelerate APAC investment",
+                "Streamline sales process"
+              ],
+              "color": "#0066cc"
+            }
+          ]
+        },
+        {
+          "id": "financial-snapshot",
+          "type": "kpi-row",
+          "position": { "x": 10, "y": 70, "width": 80, "height": 15 },
+          "metrics": [
+            {
+              "label": "Total Revenue",
+              "value": "$47.3M",
+              "change": "+18%",
+              "dataMapping": "financial.totalRevenue"
+            },
+            {
+              "label": "Pipeline Value",
+              "value": "$186M",
+              "change": "+42%",
+              "dataMapping": "pipeline.totalValue"
+            },
+            {
+              "label": "Win Rate",
+              "value": "34%",
+              "change": "+5pp",
+              "dataMapping": "performance.winRate"
+            },
+            {
+              "label": "ACV",
+              "value": "$127K",
+              "change": "+12%",
+              "dataMapping": "deals.averageContractValue"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "situation-analysis",
+      "order": 3,
+      "type": "analytical",
+      "purpose": "Establish context - market dynamics and competitive position",
+      "layout": "data-driven",
+      "title": "Market Context: Operating in a Consolidating Market",
+      "narrativeNote": "Situation: Where we are and market forces at play",
+      "elements": [
+        {
+          "id": "market-share-evolution",
+          "type": "chart",
+          "position": { "x": 10, "y": 20, "width": 45, "height": 35 },
+          "chartConfig": {
+            "type": "waterfall",
+            "title": "Market Share Evolution",
+            "dataMapping": "marketAnalysis.shareProgression",
+            "annotations": [
+              { "point": "q2", "text": "Competitor acquisition" },
+              { "point": "q4", "text": "Product launch impact" }
+            ]
+          }
+        },
+        {
+          "id": "competitive-landscape",
+          "type": "chart",
+          "position": { "x": 58, "y": 20, "width": 37, "height": 35 },
+          "chartConfig": {
+            "type": "bubble",
+            "title": "Competitive Positioning",
+            "axes": {
+              "x": "Market Share",
+              "y": "Growth Rate",
+              "size": "Revenue"
+            },
+            "dataMapping": "competitive.positioning",
+            "highlighting": { "ourCompany": true }
+          }
+        },
+        {
+          "id": "segment-performance-matrix",
+          "type": "heatmap",
+          "position": { "x": 10, "y": 58, "width": 85, "height": 30 },
+          "matrixConfig": {
+            "title": "Segment Performance vs. Opportunity",
+            "rows": ["Enterprise", "Mid-Market", "SMB", "Government"],
+            "columns": ["Q1", "Q2", "Q3", "Q4"],
+            "dataMapping": "segments.quarterlyPerformance",
+            "colorScale": { "min": "#ff6b35", "mid": "#ffd93d", "max": "#00a859" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "performance-deep-dive",
+      "order": 4,
+      "type": "analytical",
+      "purpose": "MECE analysis of performance drivers",
+      "layout": "quadrant-analysis",
+      "title": "Performance Breakdown: Growth Driven by Enterprise Excellence",
+      "narrativeNote": "Deep dive into what worked and what didn't",
+      "elements": [
+        {
+          "id": "revenue-bridge",
+          "type": "chart",
+          "position": { "x": 10, "y": 20, "width": 85, "height": 30 },
+          "chartConfig": {
+            "type": "waterfall",
+            "title": "Q4 Revenue Bridge Analysis",
+            "dataMapping": "revenue.bridgeAnalysis",
+            "categories": ["Q3 Base", "New Logos", "Expansion", "Churn", "FX Impact", "Q4 Actual"],
+            "colors": {
+              "positive": "#00a859",
+              "negative": "#ff6b35",
+              "total": "#0066cc"
+            }
+          }
+        },
+        {
+          "id": "segment-contribution",
+          "type": "chart",
+          "position": { "x": 10, "y": 53, "width": 42, "height": 35 },
+          "chartConfig": {
+            "type": "stacked-bar",
+            "title": "Revenue by Segment & Product",
+            "dataMapping": "segments.revenueContribution",
+            "showGrowthRate": true
+          }
+        },
+        {
+          "id": "sales-funnel-analysis",
+          "type": "funnel",
+          "position": { "x": 55, "y": 53, "width": 40, "height": 35 },
+          "funnelConfig": {
+            "title": "Conversion Funnel Analysis",
+            "stages": ["Leads", "MQLs", "SQLs", "Opportunities", "Closed Won"],
+            "dataMapping": "funnel.stageMetrics",
+            "showConversionRates": true,
+            "benchmark": "industry"
+          }
+        }
+      ]
+    },
+    {
+      "id": "regional-performance",
+      "order": 5,
+      "type": "geographical",
+      "purpose": "Geographic analysis revealing expansion opportunities",
+      "layout": "map-focused",
+      "title": "Regional Performance: APAC Presents Untapped Opportunity",
+      "narrativeNote": "Geographic MECE breakdown with clear opportunity areas",
+      "elements": [
+        {
+          "id": "regional-map",
+          "type": "geo-map",
+          "position": { "x": 10, "y": 20, "width": 50, "height": 45 },
+          "mapConfig": {
+            "regions": ["North America", "EMEA", "APAC", "LATAM"],
+            "dataMapping": "geographic.regionalPerformance",
+            "metric": "revenue",
+            "showGrowthIndicators": true
+          }
+        },
+        {
+          "id": "regional-metrics",
+          "type": "comparison-table",
+          "position": { "x": 63, "y": 20, "width": 32, "height": 45 },
+          "tableConfig": {
+            "columns": ["Region", "Revenue", "Growth", "Pipeline", "Win Rate"],
+            "dataMapping": "geographic.detailedMetrics",
+            "highlighting": {
+              "best": "#00a859",
+              "worst": "#ff6b35"
+            }
+          }
+        },
+        {
+          "id": "opportunity-sizing",
+          "type": "chart",
+          "position": { "x": 10, "y": 68, "width": 85, "height": 22 },
+          "chartConfig": {
+            "type": "marimekko",
+            "title": "Market Size vs. Our Share by Region",
+            "dataMapping": "geographic.opportunityAnalysis",
+            "annotation": "Bubble size = Growth potential"
+          }
+        }
+      ]
+    },
+    {
+      "id": "customer-dynamics",
+      "order": 6,
+      "type": "customer-analysis",
+      "purpose": "Customer behavior insights driving retention strategy",
+      "layout": "insights-driven",
+      "title": "Customer Dynamics: Retention Excellence, Acquisition Challenge",
+      "narrativeNote": "Customer-centric view revealing loyalty strengths and acquisition gaps",
+      "elements": [
+        {
+          "id": "cohort-analysis",
+          "type": "chart",
+          "position": { "x": 10, "y": 20, "width": 45, "height": 35 },
+          "chartConfig": {
+            "type": "cohort-retention",
+            "title": "Customer Retention Cohorts",
+            "dataMapping": "customers.cohortRetention",
+            "timeframe": "monthly",
+            "heatmapColors": true
+          }
+        },
+        {
+          "id": "customer-lifetime-value",
+          "type": "chart",
+          "position": { "x": 58, "y": 20, "width": 37, "height": 35 },
+          "chartConfig": {
+            "type": "scatter",
+            "title": "CLV vs. CAC by Segment",
+            "dataMapping": "customers.economicsAnalysis",
+            "trendline": true,
+            "targetRatio": 3
+          }
+        },
+        {
+          "id": "nps-trend",
+          "type": "chart",
+          "position": { "x": 10, "y": 58, "width": 42, "height": 30 },
+          "chartConfig": {
+            "type": "line",
+            "title": "NPS Trend & Drivers",
+            "dataMapping": "customers.npsTrend",
+            "benchmark": "industry",
+            "showDriverAnalysis": true
+          }
+        },
+        {
+          "id": "churn-reasons",
+          "type": "chart",
+          "position": { "x": 55, "y": 58, "width": 40, "height": 30 },
+          "chartConfig": {
+            "type": "treemap",
+            "title": "Churn Reason Analysis",
+            "dataMapping": "customers.churnReasons",
+            "actionableInsights": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "competitive-intelligence",
+      "order": 7,
+      "type": "competitive",
+      "purpose": "Competitive dynamics and differentiation opportunities",
+      "layout": "comparison-focused",
+      "title": "Competitive Intelligence: Winning on Value, Not Just Price",
+      "narrativeNote": "Complication: Competitive pressures and differentiation challenges",
+      "elements": [
+        {
+          "id": "win-loss-analysis",
+          "type": "chart",
+          "position": { "x": 10, "y": 20, "width": 45, "height": 35 },
+          "chartConfig": {
+            "type": "sankey",
+            "title": "Win/Loss Flow Analysis",
+            "dataMapping": "competitive.winLossFlow",
+            "showReasons": true
+          }
+        },
+        {
+          "id": "feature-comparison",
+          "type": "radar-chart",
+          "position": { "x": 58, "y": 20, "width": 37, "height": 35 },
+          "chartConfig": {
+            "title": "Capability Assessment",
+            "dimensions": ["Product", "Price", "Service", "Brand", "Technology", "Coverage"],
+            "dataMapping": "competitive.capabilityScores",
+            "competitors": ["Us", "Competitor A", "Competitor B"]
+          }
+        },
+        {
+          "id": "pricing-position",
+          "type": "chart",
+          "position": { "x": 10, "y": 58, "width": 85, "height": 30 },
+          "chartConfig": {
+            "type": "scatter",
+            "title": "Price-Performance Positioning",
+            "axes": {
+              "x": "Price Index",
+              "y": "Value Score"
+            },
+            "dataMapping": "competitive.pricingAnalysis",
+            "quadrants": ["Premium Leader", "Value Leader", "Stuck in Middle", "Price Fighter"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "forward-outlook",
+      "order": 8,
+      "type": "predictive",
+      "purpose": "Data-driven projections and scenario planning",
+      "layout": "scenario-based",
+      "title": "Forward Outlook: Multiple Paths to $60M Target",
+      "narrativeNote": "Bridge to resolution: What scenarios we face",
+      "elements": [
+        {
+          "id": "pipeline-forecast",
+          "type": "chart",
+          "position": { "x": 10, "y": 20, "width": 45, "height": 35 },
+          "chartConfig": {
+            "type": "area",
+            "title": "Pipeline Coverage & Forecast",
+            "dataMapping": "forecast.pipelineCoverage",
+            "scenarios": ["Conservative", "Base", "Aggressive"],
+            "confidenceBands": true
+          }
+        },
+        {
+          "id": "scenario-analysis",
+          "type": "scenario-table",
+          "position": { "x": 58, "y": 20, "width": 37, "height": 35 },
+          "scenarioConfig": {
+            "title": "Q1 2025 Scenarios",
+            "scenarios": [
+              { "name": "Bear", "probability": 20, "revenue": "$52M", "factors": ["Macro headwinds", "Delayed deals"] },
+              { "name": "Base", "probability": 60, "revenue": "$58M", "factors": ["Normal execution", "Steady market"] },
+              { "name": "Bull", "probability": 20, "revenue": "$65M", "factors": ["Large deal closes", "Market expansion"] }
+            ]
+          }
+        },
+        {
+          "id": "leading-indicators",
+          "type": "dashboard",
+          "position": { "x": 10, "y": 58, "width": 85, "height": 30 },
+          "dashboardConfig": {
+            "title": "Leading Indicator Dashboard",
+            "metrics": [
+              { "name": "Pipeline Velocity", "current": "42 days", "target": "35 days", "trend": "improving" },
+              { "name": "Qualified Pipeline", "current": "$186M", "target": "$200M", "trend": "stable" },
+              { "name": "Sales Productivity", "current": "$1.2M/rep", "target": "$1.5M/rep", "trend": "declining" },
+              { "name": "Demo-to-Close Rate", "current": "28%", "target": "35%", "trend": "improving" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "strategic-recommendations",
+      "order": 9,
+      "type": "recommendations",
+      "purpose": "Clear, prioritized action plan with ownership",
+      "layout": "action-oriented",
+      "title": "Strategic Recommendations: Three Moves to Accelerate Growth",
+      "narrativeNote": "Resolution: Specific actions to capture opportunity",
+      "elements": [
+        {
+          "id": "strategic-pillars",
+          "type": "strategy-framework",
+          "position": { "x": 10, "y": 20, "width": 85, "height": 40 },
+          "frameworkConfig": {
+            "pillars": [
+              {
+                "title": "1. Double Down on Enterprise",
+                "impact": "High",
+                "effort": "Medium",
+                "timeline": "Q1 2025",
+                "actions": [
+                  "Expand enterprise sales team by 40%",
+                  "Launch enterprise-specific product features",
+                  "Implement strategic account program"
+                ],
+                "owner": "CRO",
+                "investment": "$2.5M",
+                "expectedReturn": "$8M incremental revenue"
+              },
+              {
+                "title": "2. Accelerate APAC Expansion",
+                "impact": "High",
+                "effort": "High",
+                "timeline": "Q1-Q2 2025",
+                "actions": [
+                  "Establish Singapore hub",
+                  "Hire local leadership team",
+                  "Adapt product for local requirements"
+                ],
+                "owner": "CEO",
+                "investment": "$4M",
+                "expectedReturn": "$12M by Q4 2025"
+              },
+              {
+                "title": "3. Streamline Sales Process",
+                "impact": "Medium",
+                "effort": "Low",
+                "timeline": "Q1 2025",
+                "actions": [
+                  "Implement CPQ solution",
+                  "Reduce approval layers",
+                  "Automate proposal generation"
+                ],
+                "owner": "VP Sales Ops",
+                "investment": "$500K",
+                "expectedReturn": "15% productivity gain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "implementation-roadmap",
+          "type": "gantt-chart",
+          "position": { "x": 10, "y": 63, "width": 85, "height": 25 },
+          "ganttConfig": {
+            "title": "90-Day Implementation Roadmap",
+            "dataMapping": "recommendations.timeline",
+            "milestones": true,
+            "dependencies": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "appendix-divider",
+      "order": 10,
+      "type": "divider",
+      "purpose": "Transition to supporting details",
+      "layout": "simple",
+      "title": "Appendix: Supporting Analysis",
+      "elements": [
+        {
+          "id": "appendix-title",
+          "type": "text",
+          "position": { "x": 10, "y": 45, "width": 80, "height": 10 },
+          "content": "Detailed Supporting Data",
+          "style": { "fontSize": 32, "textAlign": "center", "color": "#6c757d" }
+        }
+      ]
+    }
+  ],
+  "dataMapping": {
+    "sources": [
+      {
+        "id": "salesforce",
+        "type": "crm",
+        "fields": ["opportunities", "accounts", "revenue", "pipeline"]
+      },
+      {
+        "id": "financial",
+        "type": "erp",
+        "fields": ["revenue", "costs", "margins", "forecasts"]
+      },
+      {
+        "id": "marketing",
+        "type": "automation",
+        "fields": ["leads", "campaigns", "attribution"]
+      },
+      {
+        "id": "customer",
+        "type": "support",
+        "fields": ["nps", "tickets", "churn", "satisfaction"]
+      }
+    ],
+    "transformations": [
+      {
+        "name": "quarterlyGrowth",
+        "formula": "(current.revenue - previous.revenue) / previous.revenue * 100"
+      },
+      {
+        "name": "winRate",
+        "formula": "closedWon.count / (closedWon.count + closedLost.count) * 100"
+      },
+      {
+        "name": "pipelineCoverage",
+        "formula": "pipeline.value / target.revenue"
+      }
+    ]
+  },
+  "chartConfigurations": {
+    "defaultColors": ["#003d7a", "#0066cc", "#00a859", "#ffd93d", "#ff6b35", "#8e44ad"],
+    "gridLines": true,
+    "animations": true,
+    "responsiveDesign": true,
+    "exportFormats": ["PNG", "SVG", "PDF"]
+  },
+  "presentationFlow": {
+    "sections": [
+      {
+        "name": "Setup",
+        "slides": ["title-slide", "executive-summary"],
+        "duration": "3 minutes",
+        "objective": "Establish credibility and preview key messages"
+      },
+      {
+        "name": "Situation",
+        "slides": ["situation-analysis", "performance-deep-dive", "regional-performance"],
+        "duration": "7 minutes",
+        "objective": "Build shared understanding of current state"
+      },
+      {
+        "name": "Complication",
+        "slides": ["customer-dynamics", "competitive-intelligence"],
+        "duration": "5 minutes",
+        "objective": "Identify challenges requiring action"
+      },
+      {
+        "name": "Resolution",
+        "slides": ["forward-outlook", "strategic-recommendations"],
+        "duration": "5 minutes",
+        "objective": "Present clear path forward with specific actions"
+      }
+    ],
+    "transitions": [
+      {
+        "from": "executive-summary",
+        "to": "situation-analysis",
+        "phrase": "Let's examine the market context driving these results..."
+      },
+      {
+        "from": "regional-performance",
+        "to": "customer-dynamics",
+        "phrase": "Beyond geography, customer behavior reveals critical insights..."
+      },
+      {
+        "from": "competitive-intelligence",
+        "to": "forward-outlook",
+        "phrase": "Given these dynamics, here's our forward outlook..."
+      },
+      {
+        "from": "forward-outlook",
+        "to": "strategic-recommendations",
+        "phrase": "To capture this opportunity, we recommend three strategic moves..."
+      }
+    ]
+  },
+  "qualityChecks": {
+    "soWhatTest": true,
+    "meceValidation": true,
+    "pyramidStructure": true,
+    "dataAccuracy": true,
+    "visualClarity": true
+  }
+}

@@ -1,0 +1,448 @@
+{
+  "id": "blank-template-starter",
+  "name": "Blank Strategic Template",
+  "description": "Customizable template with strategic storytelling structure for building presentations from scratch",
+  "category": "blank",
+  "version": "1.0.0",
+  "thumbnail": "/templates/thumbnails/blank-template.png",
+  "metadata": {
+    "author": "Strategic Framework",
+    "created": "2025-01-07",
+    "tags": ["blank", "custom", "starter", "flexible"],
+    "estimatedDuration": "Customizable",
+    "targetAudience": "Flexible"
+  },
+  "narrativeStructure": {
+    "framework": "Flexible SCR",
+    "guidance": "Choose your narrative approach based on audience and objective",
+    "options": [
+      {
+        "name": "Pyramid Principle",
+        "when": "Executive audiences requiring quick decisions",
+        "structure": "Conclusion → Arguments → Evidence"
+      },
+      {
+        "name": "Situation-Complication-Resolution",
+        "when": "Complex problems requiring buy-in",
+        "structure": "Context → Challenge → Solution"
+      },
+      {
+        "name": "Chronological Story",
+        "when": "Historical analysis or journey narratives",
+        "structure": "Past → Present → Future"
+      },
+      {
+        "name": "Problem-Solution",
+        "when": "Clear issues with proposed fixes",
+        "structure": "Problem → Root Cause → Solution → Impact"
+      }
+    ]
+  },
+  "globalStyles": {
+    "colorScheme": {
+      "primary": "#2563eb",
+      "secondary": "#64748b",
+      "accent": "#10b981",
+      "warning": "#f59e0b",
+      "danger": "#ef4444",
+      "background": "#ffffff",
+      "text": "#1e293b",
+      "muted": "#94a3b8"
+    },
+    "typography": {
+      "fontFamily": "Calibri, Arial, sans-serif",
+      "titleSize": 36,
+      "subtitleSize": 24,
+      "bodySize": 14,
+      "captionSize": 11
+    },
+    "spacing": {
+      "slideMargin": 40,
+      "elementGap": 20,
+      "lineHeight": 1.5
+    }
+  },
+  "slides": [
+    {
+      "id": "title-slide",
+      "order": 1,
+      "type": "title",
+      "purpose": "Establish context and credibility",
+      "layout": "flexible",
+      "title": "[Your Title Here]",
+      "subtitle": "[Your Subtitle Here]",
+      "narrativeNote": "Start strong - your title should telegraph the main message",
+      "elements": [
+        {
+          "id": "logo-placeholder",
+          "type": "image",
+          "position": { "x": 10, "y": 10, "width": 20, "height": 10 },
+          "placeholder": true,
+          "guidance": "Add company or project logo"
+        },
+        {
+          "id": "main-title",
+          "type": "text",
+          "position": { "x": 10, "y": 40, "width": 80, "height": 15 },
+          "editable": true,
+          "style": { 
+            "fontSize": 44, 
+            "fontWeight": "bold", 
+            "textAlign": "center"
+          },
+          "guidance": "Make your title action-oriented and specific"
+        },
+        {
+          "id": "subtitle",
+          "type": "text",
+          "position": { "x": 10, "y": 58, "width": 80, "height": 10 },
+          "editable": true,
+          "style": { 
+            "fontSize": 28, 
+            "textAlign": "center", 
+            "color": "#64748b"
+          },
+          "guidance": "Subtitle should clarify scope or add context"
+        },
+        {
+          "id": "metadata",
+          "type": "text",
+          "position": { "x": 10, "y": 85, "width": 80, "height": 5 },
+          "editable": true,
+          "placeholder": "[Date | Audience | Confidentiality]",
+          "style": { 
+            "fontSize": 12, 
+            "textAlign": "center", 
+            "color": "#94a3b8"
+          }
+        }
+      ],
+      "customizationOptions": {
+        "layouts": ["center", "left-aligned", "split-screen"],
+        "backgrounds": ["solid", "gradient", "image"],
+        "animations": ["fade", "slide", "zoom"]
+      }
+    },
+    {
+      "id": "agenda-or-summary",
+      "order": 2,
+      "type": "flexible",
+      "purpose": "Set expectations or provide executive summary",
+      "layout": "customizable",
+      "title": "[Agenda/Executive Summary]",
+      "narrativeNote": "Choose between agenda (for longer presentations) or executive summary (for decision documents)",
+      "elements": [
+        {
+          "id": "content-area",
+          "type": "flexible-content",
+          "position": { "x": 10, "y": 20, "width": 80, "height": 70 },
+          "templates": [
+            {
+              "name": "Numbered Agenda",
+              "structure": [
+                "1. [Section One - Time]",
+                "2. [Section Two - Time]",
+                "3. [Section Three - Time]",
+                "4. [Q&A and Next Steps]"
+              ]
+            },
+            {
+              "name": "Three-Box Summary",
+              "structure": {
+                "situation": "[Current state or context]",
+                "complication": "[Challenge or opportunity]",
+                "resolution": "[Proposed action or decision needed]"
+              }
+            },
+            {
+              "name": "Key Messages",
+              "structure": [
+                "Key Message 1: [Insight or conclusion]",
+                "Key Message 2: [Insight or conclusion]",
+                "Key Message 3: [Insight or conclusion]"
+              ]
+            }
+          ]
+        }
+      ],
+      "customizationOptions": {
+        "formats": ["bullet-list", "numbered-list", "three-column", "timeline"],
+        "visualElements": ["icons", "progress-bars", "chevrons"]
+      }
+    },
+    {
+      "id": "content-slide-1",
+      "order": 3,
+      "type": "content",
+      "purpose": "Main content delivery",
+      "layout": "flexible",
+      "title": "[Your Content Title]",
+      "narrativeNote": "Each slide should have one clear message that passes the 'so what' test",
+      "elements": [
+        {
+          "id": "slide-title",
+          "type": "text",
+          "position": { "x": 10, "y": 5, "width": 80, "height": 10 },
+          "editable": true,
+          "style": { 
+            "fontSize": 32, 
+            "fontWeight": "bold"
+          },
+          "guidance": "Title should be the key takeaway, not just a topic"
+        },
+        {
+          "id": "content-container",
+          "type": "flexible-container",
+          "position": { "x": 10, "y": 20, "width": 80, "height": 70 },
+          "layoutOptions": [
+            {
+              "name": "Single Column",
+              "zones": [
+                { "id": "main", "x": 0, "y": 0, "width": 100, "height": 100 }
+              ]
+            },
+            {
+              "name": "Two Column",
+              "zones": [
+                { "id": "left", "x": 0, "y": 0, "width": 48, "height": 100 },
+                { "id": "right", "x": 52, "y": 0, "width": 48, "height": 100 }
+              ]
+            },
+            {
+              "name": "Text + Visual",
+              "zones": [
+                { "id": "text", "x": 0, "y": 0, "width": 45, "height": 100 },
+                { "id": "visual", "x": 50, "y": 0, "width": 50, "height": 100 }
+              ]
+            },
+            {
+              "name": "Three Box",
+              "zones": [
+                { "id": "box1", "x": 0, "y": 0, "width": 31, "height": 100 },
+                { "id": "box2", "x": 34.5, "y": 0, "width": 31, "height": 100 },
+                { "id": "box3", "x": 69, "y": 0, "width": 31, "height": 100 }
+              ]
+            }
+          ],
+          "contentTypes": [
+            {
+              "type": "text",
+              "formats": ["paragraph", "bullets", "numbered"]
+            },
+            {
+              "type": "chart",
+              "options": ["bar", "line", "pie", "scatter", "waterfall"]
+            },
+            {
+              "type": "table",
+              "options": ["simple", "comparison", "financial"]
+            },
+            {
+              "type": "image",
+              "options": ["photo", "diagram", "icon"]
+            },
+            {
+              "type": "smartart",
+              "options": ["process", "cycle", "hierarchy", "matrix"]
+            }
+          ]
+        }
+      ],
+      "customizationOptions": {
+        "transitions": ["none", "fade", "push", "wipe"],
+        "emphasis": ["highlight-box", "callout", "annotation"],
+        "dataConnections": ["manual", "csv", "api", "database"]
+      }
+    },
+    {
+      "id": "closing-slide",
+      "order": 4,
+      "type": "conclusion",
+      "purpose": "Drive action and clarify next steps",
+      "layout": "action-oriented",
+      "title": "[Next Steps/Recommendations]",
+      "narrativeNote": "End with clear actions, owners, and timelines",
+      "elements": [
+        {
+          "id": "closing-title",
+          "type": "text",
+          "position": { "x": 10, "y": 5, "width": 80, "height": 10 },
+          "editable": true,
+          "style": { 
+            "fontSize": 32, 
+            "fontWeight": "bold"
+          },
+          "guidance": "Use action-oriented language"
+        },
+        {
+          "id": "action-items",
+          "type": "flexible-content",
+          "position": { "x": 10, "y": 20, "width": 80, "height": 60 },
+          "templates": [
+            {
+              "name": "Action Plan",
+              "structure": {
+                "columns": ["Action", "Owner", "Timeline", "Success Metric"],
+                "rows": [
+                  ["[Action 1]", "[Owner]", "[Date]", "[Metric]"],
+                  ["[Action 2]", "[Owner]", "[Date]", "[Metric]"],
+                  ["[Action 3]", "[Owner]", "[Date]", "[Metric]"]
+                ]
+              }
+            },
+            {
+              "name": "Recommendations",
+              "structure": [
+                "Immediate (0-30 days): [Actions]",
+                "Short-term (1-3 months): [Actions]",
+                "Long-term (3+ months): [Actions]"
+              ]
+            },
+            {
+              "name": "Decision Required",
+              "structure": {
+                "decision": "[What needs to be decided]",
+                "options": ["Option A: [Description]", "Option B: [Description]"],
+                "recommendation": "[Your recommendation and rationale]",
+                "timeline": "[When decision is needed]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "contact-info",
+          "type": "text",
+          "position": { "x": 10, "y": 85, "width": 80, "height": 10 },
+          "editable": true,
+          "placeholder": "[Contact Information | Questions?]",
+          "style": { 
+            "fontSize": 14, 
+            "textAlign": "center", 
+            "color": "#64748b"
+          }
+        }
+      ],
+      "customizationOptions": {
+        "closingTypes": ["next-steps", "recommendations", "questions", "thank-you"],
+        "callToAction": ["decision", "approval", "feedback", "action"]
+      }
+    }
+  ],
+  "slideTemplates": {
+    "additional": [
+      {
+        "id": "data-slide-template",
+        "name": "Data Analysis Slide",
+        "purpose": "Present data with clear insights",
+        "elements": ["chart", "key-insight", "supporting-data"],
+        "bestPractices": [
+          "Lead with the insight, not the data",
+          "Use appropriate chart type for the message",
+          "Highlight key data points",
+          "Include data source and date"
+        ]
+      },
+      {
+        "id": "comparison-slide-template",
+        "name": "Comparison Slide",
+        "purpose": "Compare options or scenarios",
+        "elements": ["comparison-table", "pros-cons", "recommendation"],
+        "bestPractices": [
+          "Use consistent criteria",
+          "Visual differentiation",
+          "Clear winner or recommendation",
+          "Acknowledge trade-offs"
+        ]
+      },
+      {
+        "id": "process-slide-template",
+        "name": "Process Flow Slide",
+        "purpose": "Explain steps or workflow",
+        "elements": ["process-diagram", "timeline", "milestones"],
+        "bestPractices": [
+          "Logical flow left-to-right or top-to-bottom",
+          "Clear start and end points",
+          "Highlight critical path",
+          "Include timing or dependencies"
+        ]
+      }
+    ]
+  },
+  "customizationGuidance": {
+    "narrativeFlow": {
+      "tips": [
+        "Start with your conclusion if presenting to executives",
+        "Build tension with situation-complication for buy-in",
+        "Use consistent story arc throughout",
+        "Each slide should advance the narrative"
+      ]
+    },
+    "visualHierarchy": {
+      "principles": [
+        "Most important information largest/boldest",
+        "Use color to guide attention",
+        "White space for clarity",
+        "Consistent alignment and spacing"
+      ]
+    },
+    "dataVisualization": {
+      "chartSelection": {
+        "comparison": "bar or column chart",
+        "trend": "line chart",
+        "composition": "pie or stacked bar",
+        "distribution": "histogram or scatter",
+        "relationship": "scatter or bubble"
+      }
+    },
+    "slideTransitions": {
+      "guidance": [
+        "Use consistent transitions",
+        "Avoid distracting animations",
+        "Build complexity gradually",
+        "Pause for emphasis"
+      ]
+    }
+  },
+  "dataMapping": {
+    "sources": [
+      {
+        "id": "custom",
+        "type": "flexible",
+        "fields": ["user-defined"]
+      }
+    ],
+    "inputMethods": [
+      "manual entry",
+      "CSV upload",
+      "API connection",
+      "Database query",
+      "Copy-paste from Excel"
+    ]
+  },
+  "presentationSettings": {
+    "aspectRatio": "16:9",
+    "exportFormats": ["PPTX", "PDF", "HTML", "Video"],
+    "collaborationFeatures": ["comments", "version-control", "real-time-editing"],
+    "accessibility": ["alt-text", "reading-order", "color-contrast"]
+  },
+  "qualityChecklist": {
+    "content": [
+      "Clear message per slide",
+      "Passes 'so what' test",
+      "MECE structure",
+      "Evidence supports claims"
+    ],
+    "design": [
+      "Consistent formatting",
+      "Readable fonts",
+      "Appropriate colors",
+      "Professional appearance"
+    ],
+    "delivery": [
+      "Logical flow",
+      "Time allocation",
+      "Audience appropriate",
+      "Clear next steps"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+# Product Requirements Document - PPT Generator
+
+## Project Overview
+PPT_Generator is a PowerPoint automation system designed for automated presentation generation from data files. The system uses the Gemini API for AI-powered content enhancement.
+
+## Core Features
+
+### 1. Data Processing
+- Support for CSV and Excel data files
+- Batch processing capabilities for multiple records
+- Automatic data validation and error handling
+
+### 2. AI Enhancement
+- Integration with Gemini API for intelligent content generation
+- Automatic generation of insights and summaries from data
+- Smart chart title and narrative creation
+- Visualization recommendations based on data patterns
+
+### 3. Chart Generation
+- Support for multiple chart types (bar, line, scatter, heatmap)
+- Consistent styling and branding
+- Data-driven highlighting and annotations
+- Export as images for PowerPoint integration
+
+### 4. Template System
+- Support for custom PowerPoint templates
+- Named placeholder mapping
+- Dynamic content insertion (text, charts, images, tables)
+- Template validation and error checking
+
+### 5. Output Management
+- Organized output directory structure
+- Batch generation support
+- File naming conventions
+- Presentation metadata tracking
+
+## Technical Architecture
+
+### Components
+1. **PowerPointAutomation**: Main orchestrator for processing
+2. **GeminiEnhancer**: AI integration layer
+3. **ChartGenerator**: Visualization engine
+4. **SlideMapping**: Data-to-slide mapping system
+5. **TemplateConfig**: Template configuration management
+
+### Data Flow
+1. Input data (CSV/Excel) → Processing pipeline
+2. AI enhancement via Gemini API
+3. Chart generation and styling
+4. Template population
+5. Output to generated_presentations/
+
+## Future Enhancements
+- Web API endpoint with FastAPI
+- Real-time data updates
+- Additional chart types
+- Custom branding presets
+- Multi-language support
+- Cloud storage integration
+
+## Success Criteria
+- Successfully process batch data files
+- Generate professional presentations automatically
+- Maintain consistent branding and styling
+- Provide meaningful AI-generated insights
+- Support various data visualization needs

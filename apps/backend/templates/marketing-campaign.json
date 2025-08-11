@@ -1,0 +1,724 @@
+{
+  "id": "marketing-campaign-strategic",
+  "name": "Marketing Campaign Performance Analysis",
+  "description": "Campaign ROI analysis with customer journey insights and optimization recommendations",
+  "category": "marketing",
+  "version": "1.0.0",
+  "thumbnail": "/templates/thumbnails/marketing-campaign.png",
+  "metadata": {
+    "author": "Strategic Marketing Framework",
+    "created": "2025-01-07",
+    "tags": ["marketing", "campaign", "roi", "customer-acquisition", "attribution"],
+    "estimatedDuration": "12-15 minutes",
+    "targetAudience": "CMO, Marketing Leadership, Finance"
+  },
+  "narrativeStructure": {
+    "framework": "Performance Story Arc",
+    "beginning": "Campaign objectives and investment thesis",
+    "middle": "Performance analysis and customer insights",
+    "end": "ROI validation and scaling recommendations",
+    "keyQuestions": [
+      "Did the campaign achieve its objectives?",
+      "What was the true ROI including lifetime value?",
+      "Which channels and messages drove performance?",
+      "How should we optimize future campaigns?"
+    ]
+  },
+  "globalStyles": {
+    "colorScheme": {
+      "primary": "#7c3aed",
+      "secondary": "#a855f7",
+      "accent": "#22d3ee",
+      "success": "#10b981",
+      "warning": "#f59e0b",
+      "danger": "#ef4444",
+      "background": "#ffffff",
+      "text": "#1f2937",
+      "muted": "#6b7280"
+    },
+    "typography": {
+      "fontFamily": "Segoe UI, Helvetica, sans-serif",
+      "titleSize": 38,
+      "subtitleSize": 26,
+      "bodySize": 14,
+      "captionSize": 11
+    },
+    "spacing": {
+      "slideMargin": 35,
+      "elementGap": 18,
+      "lineHeight": 1.6
+    }
+  },
+  "slides": [
+    {
+      "id": "title-slide",
+      "order": 1,
+      "type": "title",
+      "purpose": "Set expectations with campaign context and performance preview",
+      "layout": "modern-split",
+      "title": "Digital Transformation Campaign",
+      "subtitle": "Q4 2024 Performance Analysis & Optimization Insights",
+      "narrativeNote": "Hook with impressive ROI or key achievement",
+      "elements": [
+        {
+          "id": "campaign-badge",
+          "type": "badge",
+          "position": { "x": 10, "y": 10, "width": 25, "height": 8 },
+          "content": {
+            "text": "312% ROI ACHIEVED",
+            "style": { "backgroundColor": "#10b981", "color": "white", "fontSize": 18 }
+          },
+          "dataMapping": "campaign.totalROI"
+        },
+        {
+          "id": "main-title",
+          "type": "text",
+          "position": { "x": 10, "y": 35, "width": 80, "height": 15 },
+          "style": { "fontSize": 42, "fontWeight": "bold", "textAlign": "center" }
+        },
+        {
+          "id": "subtitle",
+          "type": "text",
+          "position": { "x": 10, "y": 52, "width": 80, "height": 10 },
+          "style": { "fontSize": 24, "textAlign": "center", "color": "#6b7280" }
+        },
+        {
+          "id": "campaign-stats",
+          "type": "stat-row",
+          "position": { "x": 15, "y": 70, "width": 70, "height": 15 },
+          "stats": [
+            { "label": "Investment", "value": "$2.4M", "icon": "dollar" },
+            { "label": "Reach", "value": "8.7M", "icon": "users" },
+            { "label": "Conversions", "value": "14.2K", "icon": "chart" },
+            { "label": "Duration", "value": "90 Days", "icon": "calendar" }
+          ],
+          "dataMapping": "campaign.overview"
+        }
+      ]
+    },
+    {
+      "id": "campaign-objectives",
+      "order": 2,
+      "type": "context",
+      "purpose": "Establish campaign strategy and success criteria",
+      "layout": "objective-driven",
+      "title": "Campaign Strategy: Accelerate Digital Product Adoption",
+      "narrativeNote": "Context setting - what we set out to achieve",
+      "elements": [
+        {
+          "id": "strategic-context",
+          "type": "narrative-box",
+          "position": { "x": 10, "y": 20, "width": 85, "height": 15 },
+          "content": {
+            "text": "Launched in response to competitive pressure and declining market share in digital solutions segment. Campaign designed to reposition brand as innovation leader while driving immediate pipeline generation.",
+            "style": { "backgroundColor": "#f3f4f6", "padding": 15, "borderRadius": 8 }
+          }
+        },
+        {
+          "id": "objectives-scorecard",
+          "type": "scorecard",
+          "position": { "x": 10, "y": 38, "width": 85, "height": 35 },
+          "scorecardConfig": {
+            "title": "Objectives & Achievement",
+            "objectives": [
+              {
+                "metric": "Brand Awareness",
+                "target": "+25%",
+                "actual": "+42%",
+                "status": "exceeded",
+                "weight": "20%"
+              },
+              {
+                "metric": "Lead Generation",
+                "target": "10,000",
+                "actual": "14,237",
+                "status": "exceeded",
+                "weight": "30%"
+              },
+              {
+                "metric": "Pipeline Value",
+                "target": "$25M",
+                "actual": "$31.2M",
+                "status": "exceeded",
+                "weight": "25%"
+              },
+              {
+                "metric": "Cost per Acquisition",
+                "target": "<$200",
+                "actual": "$168",
+                "status": "achieved",
+                "weight": "25%"
+              }
+            ]
+          },
+          "dataMapping": "campaign.objectives"
+        },
+        {
+          "id": "target-audience",
+          "type": "audience-segments",
+          "position": { "x": 10, "y": 76, "width": 85, "height": 18 },
+          "segments": [
+            {
+              "name": "Enterprise Decision Makers",
+              "size": "15K",
+              "channels": ["LinkedIn", "Email", "Events"],
+              "messaging": "ROI & Scale"
+            },
+            {
+              "name": "IT Leaders",
+              "size": "25K",
+              "channels": ["Webinars", "Content", "Search"],
+              "messaging": "Technical Excellence"
+            },
+            {
+              "name": "Digital Innovators",
+              "size": "40K",
+              "channels": ["Social", "Display", "Podcast"],
+              "messaging": "Future-Ready"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "performance-overview",
+      "order": 3,
+      "type": "dashboard",
+      "purpose": "High-level performance metrics showing campaign success",
+      "layout": "kpi-focused",
+      "title": "Performance Dashboard: Exceeding Targets Across All KPIs",
+      "narrativeNote": "Quick wins - show immediate value delivery",
+      "elements": [
+        {
+          "id": "funnel-performance",
+          "type": "funnel",
+          "position": { "x": 10, "y": 20, "width": 40, "height": 40 },
+          "funnelConfig": {
+            "title": "Campaign Funnel Performance",
+            "stages": [
+              { "name": "Impressions", "value": "8.7M", "benchmark": "7M" },
+              { "name": "Clicks", "value": "287K", "rate": "3.3%" },
+              { "name": "Leads", "value": "14.2K", "rate": "4.9%" },
+              { "name": "MQLs", "value": "4,821", "rate": "33.9%" },
+              { "name": "SQLs", "value": "1,687", "rate": "35.0%" },
+              { "name": "Opportunities", "value": "423", "rate": "25.1%" },
+              { "name": "Closed Won", "value": "127", "rate": "30.0%" }
+            ],
+            "dataMapping": "funnel.stages",
+            "showBenchmarks": true
+          }
+        },
+        {
+          "id": "roi-calculator",
+          "type": "roi-display",
+          "position": { "x": 53, "y": 20, "width": 42, "height": 40 },
+          "roiConfig": {
+            "title": "ROI Analysis",
+            "investment": "$2.4M",
+            "returns": {
+              "immediate": "$3.8M",
+              "projected_1yr": "$7.5M",
+              "lifetime": "$12.3M"
+            },
+            "breakdown": [
+              { "source": "Direct Sales", "value": "$3.8M" },
+              { "source": "Pipeline Generated", "value": "$4.2M" },
+              { "source": "Brand Value Lift", "value": "$1.5M" },
+              { "source": "Customer LTV Impact", "value": "$2.8M" }
+            ],
+            "dataMapping": "roi.analysis"
+          }
+        },
+        {
+          "id": "velocity-metrics",
+          "type": "metric-cards",
+          "position": { "x": 10, "y": 63, "width": 85, "height": 25 },
+          "metrics": [
+            {
+              "title": "Velocity to MQL",
+              "value": "3.2 days",
+              "change": "-45%",
+              "benchmark": "Industry: 7 days"
+            },
+            {
+              "title": "MQL to SQL",
+              "value": "8.7 days",
+              "change": "-22%",
+              "benchmark": "Industry: 14 days"
+            },
+            {
+              "title": "SQL to Close",
+              "value": "42 days",
+              "change": "-15%",
+              "benchmark": "Industry: 60 days"
+            },
+            {
+              "title": "Total Cycle",
+              "value": "54 days",
+              "change": "-28%",
+              "benchmark": "Industry: 81 days"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "channel-performance",
+      "order": 4,
+      "type": "analytical",
+      "purpose": "Channel-by-channel performance revealing optimization opportunities",
+      "layout": "multi-channel",
+      "title": "Channel Analysis: LinkedIn and Email Drive Quality, Paid Search Drives Volume",
+      "narrativeNote": "MECE channel breakdown with clear winners",
+      "elements": [
+        {
+          "id": "channel-matrix",
+          "type": "bubble-chart",
+          "position": { "x": 10, "y": 20, "width": 50, "height": 38 },
+          "chartConfig": {
+            "title": "Channel Performance Matrix",
+            "axes": {
+              "x": "Cost per Lead",
+              "y": "Lead Quality Score",
+              "size": "Volume"
+            },
+            "dataMapping": "channels.performance",
+            "quadrants": [
+              { "label": "Stars", "color": "#10b981" },
+              { "label": "High Quality", "color": "#3b82f6" },
+              { "label": "Volume Drivers", "color": "#f59e0b" },
+              { "label": "Underperformers", "color": "#ef4444" }
+            ]
+          }
+        },
+        {
+          "id": "channel-roi",
+          "type": "bar-chart",
+          "position": { "x": 63, "y": 20, "width": 32, "height": 38 },
+          "chartConfig": {
+            "title": "ROI by Channel",
+            "dataMapping": "channels.roi",
+            "showValues": true,
+            "benchmark": 100,
+            "colors": {
+              "above": "#10b981",
+              "below": "#ef4444"
+            }
+          }
+        },
+        {
+          "id": "attribution-model",
+          "type": "attribution-chart",
+          "position": { "x": 10, "y": 61, "width": 85, "height": 28 },
+          "attributionConfig": {
+            "title": "Multi-Touch Attribution Analysis",
+            "models": ["First Touch", "Last Touch", "Linear", "Time Decay", "Data-Driven"],
+            "channels": ["Paid Search", "Social", "Email", "Display", "Direct", "Organic"],
+            "dataMapping": "attribution.models",
+            "recommended": "Data-Driven"
+          }
+        }
+      ]
+    },
+    {
+      "id": "audience-insights",
+      "order": 5,
+      "type": "customer-analysis",
+      "purpose": "Deep audience insights informing future targeting",
+      "layout": "persona-driven",
+      "title": "Audience Insights: Enterprise Segment 3x More Valuable Than SMB",
+      "narrativeNote": "Customer insights that change our approach",
+      "elements": [
+        {
+          "id": "segment-performance",
+          "type": "segment-comparison",
+          "position": { "x": 10, "y": 20, "width": 45, "height": 35 },
+          "comparisonConfig": {
+            "title": "Segment Performance Analysis",
+            "segments": ["Enterprise", "Mid-Market", "SMB"],
+            "metrics": ["Conversion Rate", "AOV", "LTV", "CAC", "Payback Period"],
+            "dataMapping": "segments.comparison",
+            "highlighting": "best"
+          }
+        },
+        {
+          "id": "engagement-heatmap",
+          "type": "heatmap",
+          "position": { "x": 58, "y": 20, "width": 37, "height": 35 },
+          "heatmapConfig": {
+            "title": "Content Engagement by Persona",
+            "rows": ["C-Suite", "VP Level", "Director", "Manager", "Individual"],
+            "columns": ["Webinars", "Whitepapers", "Case Studies", "Demos", "Blog"],
+            "dataMapping": "engagement.byPersona",
+            "scale": "engagement_score"
+          }
+        },
+        {
+          "id": "journey-analysis",
+          "type": "journey-map",
+          "position": { "x": 10, "y": 58, "width": 85, "height": 32 },
+          "journeyConfig": {
+            "title": "Buyer Journey Analysis",
+            "stages": ["Awareness", "Consideration", "Evaluation", "Purchase", "Expansion"],
+            "touchpoints": [
+              { "stage": "Awareness", "channels": ["Social", "Display", "Content"], "dropoff": "15%" },
+              { "stage": "Consideration", "channels": ["Email", "Webinar", "Search"], "dropoff": "35%" },
+              { "stage": "Evaluation", "channels": ["Demo", "Sales", "Case Study"], "dropoff": "45%" },
+              { "stage": "Purchase", "channels": ["Proposal", "Negotiation"], "dropoff": "25%" }
+            ],
+            "dataMapping": "journey.stages"
+          }
+        }
+      ]
+    },
+    {
+      "id": "creative-performance",
+      "order": 6,
+      "type": "creative-analysis",
+      "purpose": "Message and creative performance insights",
+      "layout": "visual-focused",
+      "title": "Creative Analysis: 'Transform Today' Message Outperforms by 67%",
+      "narrativeNote": "What messaging resonated and why",
+      "elements": [
+        {
+          "id": "message-testing",
+          "type": "a-b-test-results",
+          "position": { "x": 10, "y": 20, "width": 45, "height": 35 },
+          "testConfig": {
+            "title": "Message Performance Testing",
+            "variants": [
+              { "name": "Transform Today", "conversion": "4.2%", "confidence": "95%", "winner": true },
+              { "name": "Future Ready", "conversion": "2.5%", "confidence": "95%" },
+              { "name": "Innovate Now", "conversion": "3.1%", "confidence": "95%" }
+            ],
+            "metrics": ["CTR", "Conversion", "Engagement", "Recall"],
+            "dataMapping": "creative.messageTests"
+          }
+        },
+        {
+          "id": "format-performance",
+          "type": "chart",
+          "position": { "x": 58, "y": 20, "width": 37, "height": 35 },
+          "chartConfig": {
+            "type": "radar",
+            "title": "Content Format Effectiveness",
+            "dimensions": ["Engagement", "Conversion", "Shareability", "Cost Efficiency", "Brand Lift"],
+            "series": ["Video", "Static Image", "Carousel", "Interactive"],
+            "dataMapping": "creative.formatPerformance"
+          }
+        },
+        {
+          "id": "creative-learnings",
+          "type": "insights-grid",
+          "position": { "x": 10, "y": 58, "width": 85, "height": 30 },
+          "insightsConfig": {
+            "title": "Key Creative Learnings",
+            "insights": [
+              {
+                "finding": "Human-centric imagery",
+                "impact": "+45% CTR",
+                "recommendation": "Continue featuring customer success stories"
+              },
+              {
+                "finding": "Data visualization",
+                "impact": "+62% engagement",
+                "recommendation": "Lead with compelling data stories"
+              },
+              {
+                "finding": "Mobile-first design",
+                "impact": "+38% conversion",
+                "recommendation": "Prioritize mobile experience in all assets"
+              },
+              {
+                "finding": "Urgency messaging",
+                "impact": "+29% response",
+                "recommendation": "Include time-bound offers strategically"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "competitive-impact",
+      "order": 7,
+      "type": "competitive",
+      "purpose": "Market impact and competitive response analysis",
+      "layout": "impact-assessment",
+      "title": "Market Impact: Share of Voice Increased 47%, Competitor Response Triggered",
+      "narrativeNote": "How the campaign shifted market dynamics",
+      "elements": [
+        {
+          "id": "share-of-voice",
+          "type": "chart",
+          "position": { "x": 10, "y": 20, "width": 45, "height": 35 },
+          "chartConfig": {
+            "type": "area",
+            "title": "Share of Voice Evolution",
+            "dataMapping": "competitive.shareOfVoice",
+            "series": ["Us", "Competitor A", "Competitor B", "Others"],
+            "annotations": [
+              { "date": "Oct 15", "text": "Campaign launch" },
+              { "date": "Nov 2", "text": "Competitor response" }
+            ]
+          }
+        },
+        {
+          "id": "sentiment-analysis",
+          "type": "sentiment-chart",
+          "position": { "x": 58, "y": 20, "width": 37, "height": 35 },
+          "sentimentConfig": {
+            "title": "Brand Sentiment Shift",
+            "metrics": ["Positive", "Neutral", "Negative"],
+            "before": { "positive": 42, "neutral": 45, "negative": 13 },
+            "after": { "positive": 67, "neutral": 28, "negative": 5 },
+            "dataMapping": "brand.sentiment"
+          }
+        },
+        {
+          "id": "competitive-wins",
+          "type": "win-loss-matrix",
+          "position": { "x": 10, "y": 58, "width": 85, "height": 30 },
+          "matrixConfig": {
+            "title": "Competitive Win/Loss During Campaign",
+            "competitors": ["Competitor A", "Competitor B", "Competitor C"],
+            "metrics": {
+              "wins": [23, 18, 12],
+              "losses": [8, 5, 3],
+              "winRate": ["74%", "78%", "80%"]
+            },
+            "dataMapping": "competitive.winLoss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "recommendations",
+      "order": 8,
+      "type": "recommendations",
+      "purpose": "Strategic recommendations for campaign optimization and scaling",
+      "layout": "action-plan",
+      "title": "Optimization Roadmap: Scale What Works, Fix What Doesn't",
+      "narrativeNote": "Clear next steps with expected impact",
+      "elements": [
+        {
+          "id": "optimization-matrix",
+          "type": "priority-matrix",
+          "position": { "x": 10, "y": 20, "width": 50, "height": 40 },
+          "matrixConfig": {
+            "title": "Optimization Priority Matrix",
+            "axes": {
+              "x": "Implementation Effort",
+              "y": "Expected Impact"
+            },
+            "items": [
+              {
+                "name": "Scale LinkedIn investment",
+                "quadrant": "quick-wins",
+                "impact": "$2.1M",
+                "effort": "Low"
+              },
+              {
+                "name": "Launch ABM program",
+                "quadrant": "strategic",
+                "impact": "$4.5M",
+                "effort": "High"
+              },
+              {
+                "name": "Optimize email nurture",
+                "quadrant": "quick-wins",
+                "impact": "$800K",
+                "effort": "Low"
+              },
+              {
+                "name": "Reduce display spend",
+                "quadrant": "fill-ins",
+                "impact": "$300K savings",
+                "effort": "Low"
+              }
+            ]
+          }
+        },
+        {
+          "id": "action-plan",
+          "type": "action-list",
+          "position": { "x": 63, "y": 20, "width": 32, "height": 40 },
+          "actionConfig": {
+            "title": "30-Day Action Plan",
+            "actions": [
+              {
+                "priority": 1,
+                "action": "Increase LinkedIn budget 40%",
+                "owner": "Paid Media Manager",
+                "deadline": "Week 1"
+              },
+              {
+                "priority": 2,
+                "action": "Launch 'Transform Today' variant",
+                "owner": "Creative Director",
+                "deadline": "Week 2"
+              },
+              {
+                "priority": 3,
+                "action": "Implement lead scoring v2",
+                "owner": "Marketing Ops",
+                "deadline": "Week 3"
+              },
+              {
+                "priority": 4,
+                "action": "Start enterprise ABM pilot",
+                "owner": "Campaign Manager",
+                "deadline": "Week 4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "investment-recommendation",
+          "type": "investment-table",
+          "position": { "x": 10, "y": 63, "width": 85, "height": 25 },
+          "investmentConfig": {
+            "title": "Q1 2025 Investment Recommendation",
+            "total": "$3.2M",
+            "allocation": [
+              { "channel": "LinkedIn", "current": "$400K", "recommended": "$650K", "change": "+63%", "rationale": "Highest ROI channel" },
+              { "channel": "Email", "current": "$200K", "recommended": "$350K", "change": "+75%", "rationale": "Best lead quality" },
+              { "channel": "Paid Search", "current": "$800K", "recommended": "$900K", "change": "+13%", "rationale": "Volume driver" },
+              { "channel": "Display", "current": "$600K", "recommended": "$300K", "change": "-50%", "rationale": "Low performance" },
+              { "channel": "Content", "current": "$400K", "recommended": "$600K", "change": "+50%", "rationale": "Long-term value" },
+              { "channel": "ABM Platform", "current": "$0", "recommended": "$400K", "change": "New", "rationale": "Enterprise focus" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "order": 9,
+      "type": "closure",
+      "purpose": "Clear call to action with timeline and ownership",
+      "layout": "decision-focused",
+      "title": "Next Steps: Approval to Scale",
+      "narrativeNote": "Drive to decision with clear ask",
+      "elements": [
+        {
+          "id": "decision-summary",
+          "type": "decision-box",
+          "position": { "x": 10, "y": 25, "width": 80, "height": 20 },
+          "decisionConfig": {
+            "ask": "Approve $3.2M investment for Q1 2025 campaign scaling",
+            "rationale": [
+              "Campaign delivered 312% ROI, exceeding all targets",
+              "Clear optimization opportunities identified",
+              "Competitive window of opportunity"
+            ],
+            "risks": [
+              "Market saturation in some channels",
+              "Competitor response intensifying"
+            ],
+            "timeline": "Decision needed by January 15th to maintain momentum"
+          }
+        },
+        {
+          "id": "success-metrics",
+          "type": "metrics-commitment",
+          "position": { "x": 10, "y": 50, "width": 80, "height": 20 },
+          "metricsConfig": {
+            "title": "Q1 2025 Success Metrics",
+            "commitments": [
+              { "metric": "Pipeline Generated", "target": "$45M", "confidence": "85%" },
+              { "metric": "Marketing Qualified Leads", "target": "7,500", "confidence": "90%" },
+              { "metric": "Cost per Acquisition", "target": "<$150", "confidence": "80%" },
+              { "metric": "ROI", "target": ">350%", "confidence": "75%" }
+            ]
+          }
+        },
+        {
+          "id": "immediate-actions",
+          "type": "timeline",
+          "position": { "x": 10, "y": 75, "width": 80, "height": 15 },
+          "timelineConfig": {
+            "items": [
+              { "date": "Today", "action": "Approve budget", "owner": "CMO" },
+              { "date": "Jan 10", "action": "Finalize media plan", "owner": "Media Team" },
+              { "date": "Jan 15", "action": "Launch optimized campaign", "owner": "Campaign Team" },
+              { "date": "Jan 31", "action": "First performance review", "owner": "Analytics Team" }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "dataMapping": {
+    "sources": [
+      {
+        "id": "marketing_automation",
+        "type": "marketo",
+        "fields": ["leads", "engagement", "attribution", "scoring"]
+      },
+      {
+        "id": "analytics",
+        "type": "google_analytics",
+        "fields": ["traffic", "conversions", "behavior", "audiences"]
+      },
+      {
+        "id": "ad_platforms",
+        "type": "multi_platform",
+        "fields": ["impressions", "clicks", "spend", "conversions"]
+      },
+      {
+        "id": "crm",
+        "type": "salesforce",
+        "fields": ["opportunities", "revenue", "pipeline", "accounts"]
+      }
+    ],
+    "calculations": [
+      {
+        "name": "roi",
+        "formula": "((revenue - cost) / cost) * 100"
+      },
+      {
+        "name": "cac",
+        "formula": "total_spend / new_customers"
+      },
+      {
+        "name": "ltv_cac_ratio",
+        "formula": "customer_lifetime_value / customer_acquisition_cost"
+      }
+    ]
+  },
+  "chartConfigurations": {
+    "defaultColors": ["#7c3aed", "#a855f7", "#22d3ee", "#10b981", "#f59e0b", "#ef4444"],
+    "animations": true,
+    "interactivity": true,
+    "responsiveDesign": true
+  },
+  "presentationFlow": {
+    "sections": [
+      {
+        "name": "Opening",
+        "slides": ["title-slide", "campaign-objectives"],
+        "duration": "2 minutes",
+        "objective": "Set context and establish success"
+      },
+      {
+        "name": "Performance",
+        "slides": ["performance-overview", "channel-performance"],
+        "duration": "4 minutes",
+        "objective": "Demonstrate ROI and effectiveness"
+      },
+      {
+        "name": "Insights",
+        "slides": ["audience-insights", "creative-performance", "competitive-impact"],
+        "duration": "5 minutes",
+        "objective": "Share learnings and market impact"
+      },
+      {
+        "name": "Recommendations",
+        "slides": ["recommendations", "next-steps"],
+        "duration": "4 minutes",
+        "objective": "Drive decision and action"
+      }
+    ]
+  }
+}

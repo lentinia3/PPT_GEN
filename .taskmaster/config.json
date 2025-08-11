@@ -1,0 +1,13 @@
+{
+  "project": {
+    "name": "PPT_Generator",
+    "description": "PowerPoint automation system for automated presentation generation from data files",
+    "rules": ["vscode"],
+    "ai": {
+      "mainModel": "claude-3-5-sonnet-20241022",
+      "researchModel": "claude-3-5-sonnet-20241022",
+      "fallbackModel": "claude-3-5-sonnet-20241022"
+    }
+  },
+  "tasks": []
+}

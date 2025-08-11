@@ -1,0 +1,65 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    /* Linting */
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+
+    /* Path mapping */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./apps/frontend/src/*"],
+      "@/components/*": ["./apps/frontend/src/components/*"],
+      "@/pages/*": ["./apps/frontend/src/pages/*"],
+      "@/hooks/*": ["./apps/frontend/src/hooks/*"],
+      "@/utils/*": ["./apps/frontend/src/utils/*"],
+      "@/types/*": ["./apps/frontend/src/types/*"],
+      "@/api/*": ["./apps/frontend/src/api/*"],
+      "@/store/*": ["./apps/frontend/src/store/*"],
+      "@/assets/*": ["./apps/frontend/src/assets/*"],
+      "@ppt-generator/*": ["./packages/*"]
+    },
+
+    /* Additional options */
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true
+  },
+  "include": [
+    "apps/*/src/**/*",
+    "apps/**/*.ts",
+    "apps/**/*.tsx",
+    "packages/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "build",
+    "**/*.test.ts",
+    "**/*.test.tsx",
+    "**/*.spec.ts",
+    "**/*.spec.tsx"
+  ],
+  "references": [
+    {
+      "path": "./apps/frontend"
+    }
+  ]
+}
